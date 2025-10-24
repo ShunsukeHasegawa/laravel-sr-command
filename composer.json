@@ -1,0 +1,28 @@
+{
+    "name": "lazgram/laravel-sr-command",
+    "description": "Artisan command to generate Service and Repository classes for Laravel.",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Lazgram\\LaravelSrCommand\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Lazgram\\LaravelSrCommand\\SrCommandServiceProvider"
+            ]
+        }
+    },
+    "authors": [
+        {
+            "name": "Shunsuke Hasegawa",
+            "email": "hsgw0414@gmail.com"
+        }
+    ],
+    "require": {
+        "php": ">=8.0",
+        "illuminate/support": "^10.0|^11.0|^12.0"
+    }
+}
